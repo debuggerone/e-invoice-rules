@@ -1,0 +1,3 @@
+# Manifest contract v1
+
+Validate manifests against validation-package.schema.json (JSON Schema 2020-12). Execute profile steps in array order. Artifact keys and step IDs are logical identifiers. Engines must additionally check referenced artifact keys exist, step IDs are unique per profile, paths resolve inside the package root, SHA-256 matches before execution, and all dependencies are available. Resolve XML imports only from approved local artifacts; deny arbitrary network access during validation. XSLT engines must support the declared version. SVRL results are to be normalized consistently across runtimes. No production manifest is supplied by this scaffold.
