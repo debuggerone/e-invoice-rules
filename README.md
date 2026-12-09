@@ -7,6 +7,6 @@ Language-independent, versioned validation packages for electronic invoices. Run
 - `resources/artifacts/`: redistributable upstream validation artifacts, organized by standard and version.
 - `tests/conformance/`: shared invoice fixtures and expected validation results.
 
-Manifests describe ordered validation steps and reference original XSD, Schematron, XSLT and supporting files. All package paths are repository-relative POSIX paths. Remote artifacts must be pinned by SHA-256 before use. Original third-party license terms remain applicable. Project-authored definitions are intended to be Apache-2.0; the full license text must be added before release.
+Manifests describe ordered validation steps and reference original XSD, Schematron, XSLT and supporting files. All package paths are repository-relative POSIX paths. Remote artifacts must be pinned by SHA-256 before use. Original third-party license terms remain applicable. Project-authored definitions, tools and synthetic fixtures are licensed under [Apache-2.0](LICENSE). See [third-party materials](THIRD-PARTY.md) for the licensing of upstream and adapted files.
 
-Initial scope: ZUGFeRD and Peppol BIS Billing. No production-ready rule packages are included in the initial scaffold.
+The versioned contracts cover all five ZUGFeRD 2.5.2 profiles and Peppol BIS Billing 3.0.22 invoice and credit note. Each runtime must materialize the required assets from the pinned sources. Candidate expectations and their provenance are recorded in `tests/conformance/manifest.json`.
