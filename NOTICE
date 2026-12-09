@@ -2,5 +2,5 @@ e-invoice-rules
 Copyright 2026 e-invoice-rules contributors
 
 The project's original package definitions, import tools, schema and synthetic
-fixtures are licensed under the Apache License, Version 2.0. Upstream material
+fixtures are licensed under AGPL-3.0-only. Upstream material
 retains its own terms. See THIRD-PARTY.md and the per-fixture provenance.
