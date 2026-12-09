@@ -1,0 +1,16 @@
+{
+  "schematron": {
+    "repository": "https://github.com/Schematron/schematron.git",
+    "commit": "77dcd36c53d12ed786c144ece3b2af7694abdc56",
+    "license": "See upstream license terms"
+  },
+  "saxonHe": {
+    "version": "10.9",
+    "url": "https://repo.maven.apache.org/maven2/net/sf/saxon/Saxon-HE/10.9/Saxon-HE-10.9.jar",
+    "size": 5754909,
+    "sha256": "491d8edf4ec811d15c2b2417b007218b9b938f15e4dfbad004025beb4e70e960",
+    "license": "MPL-2.0",
+    "licenseSource": "https://www.saxonica.com/html/license/terms.html"
+  },
+  "note": "Build-time compiler dependency only. Byte-for-byte output across runtime environments must be established separately."
+}
