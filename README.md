@@ -1,5 +1,7 @@
 # E-Invoice Rules
 
+Available under AGPL-3.0-only or a separately negotiated [commercial license](COMMERCIAL-LICENSING.md) for the project’s own contributions.
+
 Language-independent, versioned validation packages for electronic invoices. Runtime implementations (including .NET) live in separate repositories.
 
 - `schemas/`: JSON Schema contracts for package manifests.
