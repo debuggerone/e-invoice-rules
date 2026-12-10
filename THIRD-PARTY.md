@@ -7,3 +7,6 @@
 | OpenPeppol BIS Billing 3.0.22 and code lists | The package records upstream sources, identifiers and hashes. The rules, compiled outputs, syntax archives and complete code lists are separately obtained. Consult the license and notices applicable to each locked file before redistributing it. [OpenPeppol sources at the pinned revision](https://github.com/OpenPEPPOL/peppol-bis-invoice-3/tree/38d693d71d28d813781323a6ca97324edcc4d239) |
 
 Keep the source notices and applicable licenses alongside any redistributed upstream file. Review any added upstream file before including its bytes in this repository or a release.
+
+| XRechnung 3.0.2 configuration `v2026-08-31` | The preserved configuration and included schemas retain the upstream Apache-2.0 license and bundled notices under `resources/artifacts/allinvoice-legacy/2026-08-31/xrechnung/2026-08-31/`. The package manifest pins every file and the original archive. |
+| Mustangproject ZF_250 resources at `b0c60e456e63596b3ec3ac76e94374dc6e109c4f` | The preserved schemas, stylesheets and code lists retain their upstream notices under `resources/artifacts/allinvoice-legacy/2026-08-31/factur-x/mustang-zf250/`. |
